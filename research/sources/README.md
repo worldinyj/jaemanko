@@ -31,3 +31,6 @@
 | `jaemanko_memorial_photos.zip` | 가족 아카이브 사진 모음. [공개 사진 앨범](https://jaemanko.secondlife.lol/memorial/albums/) · [영상 프로젝트 사진 목록](../../film/02_archive/PHOTO_REGISTRY.csv) |
 
 공개 출처 링크는 해당 기관의 이용 안내에 따른다.
+
+## 2026-11-28 추가 자료
+[제9차 심층조사](심층조사_9차_2026-11-28.md)와 [등록부](ARCHIVE_REQUEST_REGISTER.csv) R377~R390 참조. 감사기록 BA0014291은 사용자 제공 상세 목록이며 원문 미확보; 월간 고신 1982년 6월호 26쪽은 사용자 첨부 스캔에서 실명 확인. 전화 자문은 가족 전달 요지, 교정기록 비교 사례는 이전 검색 결과이며 근거 원문 미확보. 원문 PDF 및 개인 식별 자료는 별도 보관.
