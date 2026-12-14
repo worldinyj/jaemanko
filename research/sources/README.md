@@ -14,6 +14,7 @@
 | 대한민국 관보 제1604호 | 1956.07.23 · [관보 검색](https://theme.archives.go.kr/next/gazette/formKeywordSearchs.do) | 본호·호외 확인. 이 범위에서 감서리 시설 개설허가 공고를 찾지 못함 |
 | 대한민국 관보 제2300호 | 1959.04.30 · 6쪽 · 보건사회부 공고 제599호 · [관보 원문](https://theme.archives.go.kr/viewer/common/archWebViewer.do?singleData=N&archiveEventId=0027983020) | 1959.04.25 재단법인 설립 허가(보허 제431호). 설립자·이사장 박만석, 감사 고재만 |
 | 『마산일보』 숭의원장 교체 기사 | 1960.06.28 · 2면 7단 및 같은 면의 이어지는 본문 · `CNTS-00113046990` · [기사 기록](https://www.nl.go.kr/newspaper/detail.do?content_id=CNTS-00113046990) · [판독 메모](마산일보_1960-06-28_기사_판독.md) | 고재만의 이사장 취임, ‘후임 원장’이라는 표현과 후속 교체 신청을 보도 |
+| 경상남도기록원 「고성숭의원.pdf」 | 2026.06.27(단기 4293.6.27) · 23쪽 공개자료 · [상세 판독 메모](경상남도기록원_고성숭의원_법인임원_원문판독_2026-12-14.md) | PDF 21쪽(원문 쪽수 17)에 ‘재단법인 고성숭의원 이사장 高在萬’ 기재. PDF 23쪽은 인감증명 관련 부속 기록으로 보임. 원본 PDF는 별도 보관 |
 | 국가기록원 「고성숭의원」 | `BA0177399` · 1961년 목록 · [시설 허가 신청 416~437쪽](https://www.archives.go.kr/next/newsearch/showDetailPopup.do?rc_code=1310377&rc_rfile_no=200301028151&rc_ritem_no=000000000005&sitePage=0-0-0) · [법인 설립 신청 224~415쪽](https://www.archives.go.kr/next/newsearch/showDetailPopup.do?rc_code=1310377&rc_rfile_no=200301028151&rc_ritem_no=000000000004&sitePage=0-0-0) | 부산분원 소장 목록. 1956년 개설 허가 및 임원 변경 확인에 우선할 본문·붙임 미열람 |
 | 고성군 마을 연혁과 전재 자료 | [2016년 군지 827쪽](https://www.goseong.go.kr/document/gunji/03/3-15_1_751.pdf#page=77) · [2002년 다음카페](https://cafe.daum.net/donggoang30/7FC7/891?svc=cafeapi) · [2016년 네이버 블로그](https://m.blog.naver.com/hmi0419/220831547688) | 군지에 1956년 허가 기록. 2002년 게시물에 7월 23일과 고재만 기재. 전재 원본과 허가 원문 미확인 |
 | 고려신학교 제9회 동창회 명단과 기증 공지 | [고려신학대학원 공식 명단](https://www.kts.ac.kr/home/el_name/10?page=5) · [1950년대 입학원서철 기증 공지](https://www.kts.ac.kr/home/ssosik/1288?page=36) | 고재만의 이름과 졸업 기수. 개별 학적 및 노회 기록 미열람 |
@@ -58,3 +59,4 @@
 
 ## 2026-11-29 제17차 (Track A)
 [호주 선교기록 집중조사](심층조사_17차_호주선교_2026-11-29.md): 1940 대표단 보고서 2개 기관 목록, 캐나다 MG1 vol2281 마산 1936 결의 인용, NSW Box129 선교사 자료, Chronicle, 1946/1948 보고서 구분. R451~R463 추가(총 163). [해외 문의 초안](../requests/해외선교기록_문의_2026-11-29.md). 신규 직접 사료 미확보; 메일 미발송; 현장·영상 유지.
+
